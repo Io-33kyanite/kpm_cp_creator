@@ -1,16 +1,50 @@
-# kpm_cp_creator
+# KoPpoMai Control Point Creator (Georeferencer)
 
-A new Flutter project.
+Flutter web app for placing paired control points on a web map and an
+illustrated map, then exporting them as JSON for `controlPoints.json`.
+This is used for Map Storytelling App KoPpoMai.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Side-by-side web map and illustrated map
+- Place paired control points and delete them
+- JSON output with copy-to-clipboard button
+- Designed for browser use (Flutter Web)
 
-A few resources to get you started if this is your first Flutter project:
+## Requirements
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter SDK (3.x)
+- Chrome (or another Flutter-supported browser)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Quick Start
+
+```sh
+flutter pub get
+flutter run -d chrome
+```
+
+## Usage
+
+1. Upload an illustrated map.
+2. Click a location on the web map and the corresponding spot on the image map.
+3. Click "Add" to register the control point.
+4. Use the top-left button to open the JSON output and copy it.
+
+## Build (Web)
+
+```sh
+flutter build web --base-href /REPO_NAME/
+```
+
+## Deploy to GitHub Pages (using `docs/`)
+
+1. Build the web app.
+2. Copy the contents of `build/web` into `docs/` (so `docs/index.html` exists).
+3. Commit and push.
+4. GitHub Settings → Pages → Deploy from branch → `/docs`.
+
+## Project Layout
+
+- `lib/main.dart`: app UI and logic
+- `assets/`: images (markers, base map)
+- `web/`: web bootstrap files
