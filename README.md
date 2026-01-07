@@ -1,8 +1,15 @@
 # KoPpoMai Control Point Creator (Georeferencer)
 
-Flutter web app for placing paired control points on a web map and an
-illustrated map, then exporting them as JSON for `controlPoints.json`.
-This is used for Map Storytelling App KoPpoMai.
+
+<img style="float: left; margin-right: 20px;" src="web/favicon.png" alt="Favicon" width="120"/>
+
+This tool is designed for creating georeferencing control points for [KoPpoMai](https://apps.apple.com/jp/app/koppomai/id1659021039), an iOS application for map storytelling creation.
+
+Flutter web app for placing paired control points on a web map and an illustrated map, then exporting them as JSON for `controlPoints.json`.
+
+_Developed by Iori Sasaki, Akita University_
+
+---
 
 ## Features
 
